@@ -1,0 +1,9 @@
+rule,n_cells
+loaded droplets,29065
+demuxlet singlets,24679
+n_genes >= 200,28871
+n_genes <= 2500,29063
+total_counts >= 500,29065
+author cell-type label present,29056
+all filters,24560
+Scrublet singlets after other filters,24230
