@@ -198,7 +198,7 @@ def plot_pca_variance(adata, outdir: Path | None = None) -> Path:
     return _save(fig, "pca_variance.png", outdir)
 
 
-def _umap_panel(ax, adata, basis, color, palette, title):
+def _umap_panel(ax, adata, basis, color, palette, title, markerscale=3, legend_fontsize=7):
     coords = adata.obsm[basis]
     labels = adata.obs[color].astype(str)
     order = list(palette) if palette else sorted(labels.unique())
@@ -222,11 +222,13 @@ def _umap_panel(ax, adata, basis, color, palette, title):
     ax.set_ylabel("UMAP 2")
     ax.set_title(title)
     ax.legend(
-        markerscale=3,
-        fontsize=7,
+        markerscale=markerscale,
+        fontsize=legend_fontsize,
         loc="center left",
         bbox_to_anchor=(1.01, 0.5),
         borderaxespad=0.0,
+        handletextpad=0.4,
+        labelspacing=0.35,
     )
 
 
@@ -242,9 +244,10 @@ def plot_integration_umaps(adata, outdir: Path | None = None) -> Path:
 
 
 def plot_umap_annotation(adata, outdir: Path | None = None) -> Path:
-    fig, axes = plt.subplots(1, 3, figsize=(13.6, 4.3))
-    _umap_panel(axes[0], adata, "X_umap", "cell_type", CELLTYPE_PALETTE, "Consensus cell type")
-    _umap_panel(axes[1], adata, "X_umap", "condition", CONDITION_PALETTE, "Condition")
+    fig, axes = plt.subplots(1, 3, figsize=(15.2, 4.8))
+    panel_kw = {"markerscale": 4.5, "legend_fontsize": 9}
+    _umap_panel(axes[0], adata, "X_umap", "cell_type", CELLTYPE_PALETTE, "Consensus cell type", **panel_kw)
+    _umap_panel(axes[1], adata, "X_umap", "condition", CONDITION_PALETTE, "Condition", **panel_kw)
     _umap_panel(
         axes[2],
         adata,
@@ -252,7 +255,9 @@ def plot_umap_annotation(adata, outdir: Path | None = None) -> Path:
         "author_cell_type",
         CELLTYPE_PALETTE,
         "Author labels",
+        **panel_kw,
     )
+    fig.suptitle("Cell-type annotation on the Harmony UMAP", fontsize=13, y=1.02)
     fig.tight_layout()
     return _save(fig, "umap_annotation.png", outdir)
 
@@ -282,12 +287,20 @@ def plot_marker_dotplot(adata, markers, groupby="cell_type", outdir: Path | None
         present,
         groupby=groupby,
         standard_scale="var",
+        title="Canonical markers by annotated cell type",
+        figsize=(12.8, 4.4),
         show=False,
         return_fig=True,
     )
-    dp.savefig(Path(outdir or FIGURE_DIR) / "marker_dotplot.png")
+    outdir = Path(outdir) if outdir is not None else FIGURE_DIR
+    outdir.mkdir(parents=True, exist_ok=True)
+    path = outdir / "marker_dotplot.png"
+    # Scanpy's default canvas leaves a large empty band above the dots.
+    axes = dp.get_axes()
+    fig = axes["mainplot_ax"].figure
+    fig.savefig(path, dpi=160, bbox_inches="tight", pad_inches=0.12, facecolor="white")
     plt.close("all")
-    return Path(outdir or FIGURE_DIR) / "marker_dotplot.png"
+    return path
 
 
 def plot_annotation_heatmap(adata, outdir: Path | None = None) -> Path:
@@ -362,22 +375,71 @@ def plot_composition_forest(tests: pd.DataFrame, outdir: Path | None = None) -> 
 
 
 def plot_volcano(results: pd.DataFrame, cell_type: str, outdir: Path | None = None) -> Path:
+    from adjustText import adjust_text
+
     df = results.dropna(subset=["padj", "log2FoldChange"]).copy()
     df["neglog10"] = -np.log10(df["padj"].clip(lower=1e-300))
-    fig, ax = plt.subplots(figsize=(6.2, 4.8))
+    n_up = int((df["significant"] & (df["log2FoldChange"] > 0)).sum())
+    n_down = int((df["significant"] & (df["log2FoldChange"] < 0)).sum())
+    fig, ax = plt.subplots(figsize=(7.4, 5.6))
     ns = ~df["significant"]
-    ax.scatter(df.loc[ns, "log2FoldChange"], df.loc[ns, "neglog10"], s=8, c="#C5CDD6", rasterized=True, label="Not significant")
     up = df["significant"] & (df["log2FoldChange"] > 0)
     down = df["significant"] & (df["log2FoldChange"] < 0)
-    ax.scatter(df.loc[up, "log2FoldChange"], df.loc[up, "neglog10"], s=10, c="#C44E52", rasterized=True, label="Up in stimulated")
-    ax.scatter(df.loc[down, "log2FoldChange"], df.loc[down, "neglog10"], s=10, c="#3B6D9A", rasterized=True, label="Down in stimulated")
+    ax.scatter(
+        df.loc[ns, "log2FoldChange"],
+        df.loc[ns, "neglog10"],
+        s=8,
+        c="#C5CDD6",
+        rasterized=True,
+        label="Not significant",
+    )
+    ax.scatter(
+        df.loc[up, "log2FoldChange"],
+        df.loc[up, "neglog10"],
+        s=10,
+        c="#C44E52",
+        rasterized=True,
+        label=f"Up in stimulated (n={n_up:,})",
+    )
+    ax.scatter(
+        df.loc[down, "log2FoldChange"],
+        df.loc[down, "neglog10"],
+        s=10,
+        c="#3B6D9A",
+        rasterized=True,
+        label=f"Down in stimulated (n={n_down:,})",
+    )
     ax.axvline(1, color="#888888", ls="--", lw=0.8)
     ax.axvline(-1, color="#888888", ls="--", lw=0.8)
     ax.axhline(-np.log10(0.05), color="#888888", ls="--", lw=0.8)
+
+    labeled = df.loc[df["significant"]].copy()
+    labeled["score"] = labeled["log2FoldChange"].abs() * labeled["neglog10"]
+    labeled = labeled.nlargest(10, "score")
+    texts = [
+        ax.text(row.log2FoldChange, row.neglog10, row.gene, fontsize=8, color="#1F2A37")
+        for row in labeled.itertuples()
+    ]
+    xmin, xmax = ax.get_xlim()
+    ax.set_xlim(xmin, xmax + 1.4)
+    adjust_text(
+        texts,
+        ax=ax,
+        arrowprops={"arrowstyle": "-", "color": "#666666", "lw": 0.6},
+        expand=(1.3, 1.45),
+        force_text=(0.8, 1.0),
+        force_static=(0.4, 0.6),
+        lim=400,
+    )
+
     ax.set_xlabel("log2 fold change (stimulated / control)")
     ax.set_ylabel("−log10 adjusted p-value")
-    ax.set_title(f"Pseudobulk DE: {cell_type}")
-    ax.legend(fontsize=8)
+    ax.set_title(
+        f"Pseudobulk DE: {cell_type}\n"
+        f"{n_up:,} up and {n_down:,} down at FDR < 0.05 and |log2FC| ≥ 1",
+        fontsize=11,
+    )
+    ax.legend(fontsize=8, loc="center left", bbox_to_anchor=(1.02, 0.5), borderaxespad=0.0)
     fig.tight_layout()
     return _save(fig, "volcano.png", outdir)
 
