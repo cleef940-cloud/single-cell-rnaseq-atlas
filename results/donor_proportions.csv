@@ -1,0 +1,129 @@
+donor,condition,cell_type,n,proportion
+donor_101,control,B cells,108,0.12796208530805686
+donor_101,control,CD14+ Monocytes,219,0.259478672985782
+donor_101,control,CD4 T cells,312,0.3696682464454976
+donor_101,control,CD8 T cells,62,0.07345971563981042
+donor_101,control,Dendritic cells,14,0.016587677725118485
+donor_101,control,FCGR3A+ Monocytes,67,0.07938388625592417
+donor_101,control,Megakaryocytes,2,0.002369668246445498
+donor_101,control,NK cells,60,0.07109004739336493
+donor_101,stimulated,B cells,146,0.12521440823327615
+donor_101,stimulated,CD14+ Monocytes,287,0.24614065180102915
+donor_101,stimulated,CD4 T cells,413,0.3542024013722127
+donor_101,stimulated,CD8 T cells,77,0.0660377358490566
+donor_101,stimulated,Dendritic cells,24,0.02058319039451115
+donor_101,stimulated,FCGR3A+ Monocytes,109,0.09348198970840481
+donor_101,stimulated,Megakaryocytes,7,0.006003430531732418
+donor_101,stimulated,NK cells,103,0.08833619210977701
+donor_1015,control,B cells,441,0.16666666666666666
+donor_1015,control,CD14+ Monocytes,835,0.31557067271352984
+donor_1015,control,CD4 T cells,870,0.3287981859410431
+donor_1015,control,CD8 T cells,143,0.054043839758125475
+donor_1015,control,Dendritic cells,25,0.00944822373393802
+donor_1015,control,FCGR3A+ Monocytes,153,0.05782312925170068
+donor_1015,control,Megakaryocytes,3,0.0011337868480725624
+donor_1015,control,NK cells,176,0.06651549508692366
+donor_1015,stimulated,B cells,364,0.15476190476190477
+donor_1015,stimulated,CD14+ Monocytes,742,0.31547619047619047
+donor_1015,stimulated,CD4 T cells,749,0.31845238095238093
+donor_1015,stimulated,CD8 T cells,141,0.05994897959183673
+donor_1015,stimulated,Dendritic cells,22,0.00935374149659864
+donor_1015,stimulated,FCGR3A+ Monocytes,150,0.06377551020408163
+donor_1015,stimulated,Megakaryocytes,11,0.00467687074829932
+donor_1015,stimulated,NK cells,173,0.07355442176870748
+donor_1016,control,B cells,122,0.0727489564698867
+donor_1016,control,CD14+ Monocytes,388,0.2313655336911151
+donor_1016,control,CD4 T cells,452,0.2695289206917114
+donor_1016,control,CD8 T cells,499,0.2975551580202743
+donor_1016,control,Dendritic cells,10,0.005963029218843173
+donor_1016,control,FCGR3A+ Monocytes,81,0.04830053667262969
+donor_1016,control,Megakaryocytes,2,0.0011926058437686344
+donor_1016,control,NK cells,123,0.07334525939177101
+donor_1016,stimulated,B cells,126,0.07711138310893513
+donor_1016,stimulated,CD14+ Monocytes,368,0.2252141982864137
+donor_1016,stimulated,CD4 T cells,392,0.23990208078335373
+donor_1016,stimulated,CD8 T cells,473,0.2894736842105263
+donor_1016,stimulated,Dendritic cells,10,0.006119951040391677
+donor_1016,stimulated,FCGR3A+ Monocytes,85,0.052019583843329255
+donor_1016,stimulated,Megakaryocytes,5,0.0030599755201958386
+donor_1016,stimulated,NK cells,175,0.10709914320685435
+donor_1039,control,B cells,26,0.06718346253229975
+donor_1039,control,CD14+ Monocytes,121,0.31266149870801035
+donor_1039,control,CD4 T cells,177,0.4573643410852713
+donor_1039,control,CD8 T cells,20,0.05167958656330749
+donor_1039,control,Dendritic cells,8,0.020671834625323
+donor_1039,control,FCGR3A+ Monocytes,13,0.03359173126614987
+donor_1039,control,Megakaryocytes,2,0.00516795865633075
+donor_1039,control,NK cells,20,0.05167958656330749
+donor_1039,stimulated,B cells,40,0.0686106346483705
+donor_1039,stimulated,CD14+ Monocytes,168,0.2881646655231561
+donor_1039,stimulated,CD4 T cells,279,0.47855917667238423
+donor_1039,stimulated,CD8 T cells,29,0.04974271012006861
+donor_1039,stimulated,Dendritic cells,15,0.025728987993138937
+donor_1039,stimulated,FCGR3A+ Monocytes,24,0.0411663807890223
+donor_1039,stimulated,Megakaryocytes,6,0.010291595197255575
+donor_1039,stimulated,NK cells,22,0.03773584905660377
+donor_107,control,B cells,44,0.08627450980392157
+donor_107,control,CD14+ Monocytes,213,0.4176470588235294
+donor_107,control,CD4 T cells,171,0.3352941176470588
+donor_107,control,CD8 T cells,17,0.03333333333333333
+donor_107,control,Dendritic cells,6,0.011764705882352941
+donor_107,control,FCGR3A+ Monocytes,24,0.047058823529411764
+donor_107,control,Megakaryocytes,2,0.00392156862745098
+donor_107,control,NK cells,33,0.06470588235294118
+donor_107,stimulated,B cells,61,0.11619047619047619
+donor_107,stimulated,CD14+ Monocytes,183,0.3485714285714286
+donor_107,stimulated,CD4 T cells,186,0.35428571428571426
+donor_107,stimulated,CD8 T cells,16,0.030476190476190476
+donor_107,stimulated,Dendritic cells,11,0.02095238095238095
+donor_107,stimulated,FCGR3A+ Monocytes,22,0.0419047619047619
+donor_107,stimulated,Megakaryocytes,3,0.005714285714285714
+donor_107,stimulated,NK cells,43,0.08190476190476191
+donor_1244,control,B cells,115,0.06287588846364134
+donor_1244,control,CD14+ Monocytes,432,0.2361946418808092
+donor_1244,control,CD4 T cells,1034,0.5653362493165665
+donor_1244,control,CD8 T cells,93,0.05084745762711865
+donor_1244,control,Dendritic cells,25,0.01366867140513942
+donor_1244,control,FCGR3A+ Monocytes,41,0.02241662110442865
+donor_1244,control,Megakaryocytes,3,0.0016402405686167304
+donor_1244,control,NK cells,86,0.047020229633679606
+donor_1244,stimulated,B cells,100,0.06830601092896176
+donor_1244,stimulated,CD14+ Monocytes,307,0.20969945355191258
+donor_1244,stimulated,CD4 T cells,848,0.5792349726775956
+donor_1244,stimulated,CD8 T cells,54,0.036885245901639344
+donor_1244,stimulated,Dendritic cells,30,0.020491803278688523
+donor_1244,stimulated,FCGR3A+ Monocytes,16,0.01092896174863388
+donor_1244,stimulated,Megakaryocytes,9,0.006147540983606557
+donor_1244,stimulated,NK cells,100,0.06830601092896176
+donor_1256,control,B cells,213,0.10349854227405247
+donor_1256,control,CD14+ Monocytes,396,0.1924198250728863
+donor_1256,control,CD4 T cells,1001,0.48639455782312924
+donor_1256,control,CD8 T cells,148,0.07191448007774538
+donor_1256,control,Dendritic cells,20,0.009718172983479106
+donor_1256,control,FCGR3A+ Monocytes,44,0.021379980563654033
+donor_1256,control,Megakaryocytes,10,0.004859086491739553
+donor_1256,control,NK cells,226,0.1098153547133139
+donor_1256,stimulated,B cells,220,0.10858835143139191
+donor_1256,stimulated,CD14+ Monocytes,403,0.19891411648568608
+donor_1256,stimulated,CD4 T cells,968,0.4777887462981244
+donor_1256,stimulated,CD8 T cells,151,0.07453109575518263
+donor_1256,stimulated,Dendritic cells,33,0.016288252714708785
+donor_1256,stimulated,FCGR3A+ Monocytes,55,0.027147087857847977
+donor_1256,stimulated,Megakaryocytes,10,0.004935834155972359
+donor_1256,stimulated,NK cells,186,0.09180651530108588
+donor_1488,control,B cells,214,0.10808080808080808
+donor_1488,control,CD14+ Monocytes,308,0.15555555555555556
+donor_1488,control,CD4 T cells,1178,0.5949494949494949
+donor_1488,control,CD8 T cells,67,0.03383838383838384
+donor_1488,control,Dendritic cells,33,0.016666666666666666
+donor_1488,control,FCGR3A+ Monocytes,68,0.03434343434343434
+donor_1488,control,Megakaryocytes,4,0.00202020202020202
+donor_1488,control,NK cells,108,0.05454545454545454
+donor_1488,stimulated,B cells,291,0.11416241663397411
+donor_1488,stimulated,CD14+ Monocytes,408,0.1600627697136132
+donor_1488,stimulated,CD4 T cells,1484,0.5821890937622597
+donor_1488,stimulated,CD8 T cells,66,0.025892506865437426
+donor_1488,stimulated,Dendritic cells,45,0.017653981953707338
+donor_1488,stimulated,FCGR3A+ Monocytes,88,0.0345233424872499
+donor_1488,stimulated,Megakaryocytes,20,0.007846214201647704
+donor_1488,stimulated,NK cells,147,0.05766967438211063

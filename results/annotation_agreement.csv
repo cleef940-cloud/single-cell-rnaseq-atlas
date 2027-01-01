@@ -1,0 +1,5 @@
+comparison,accuracy,ari,n
+marker_cell_type vs author_cell_type,0.9188609162195626,0.8859917422342399,24230
+celltypist_lineage vs author_cell_type,0.7809327280231119,0.7294384695868144,24230
+cell_type vs author_cell_type,0.9188609162195626,0.8859917422342399,24230
+marker_cell_type vs celltypist_lineage,0.7834502682624845,0.7693362671179065,24230

@@ -1,0 +1,549 @@
+{
+  "n_loaded": 29065,
+  "n_after_qc": 24230,
+  "n_genes": 15654,
+  "n_donors": 8,
+  "n_scrublet_removed_after_filters": 330,
+  "mito": {
+    "n_mt_genes": 13,
+    "total_mt_umis": 0.0,
+    "max_pct_mt": 0.0,
+    "mito_filter_informative": false
+  },
+  "mixing": {
+    "donor_silhouette_pca": -0.05358289182186127,
+    "donor_silhouette_harmony": -0.05685667915251514,
+    "condition_silhouette_pca": 0.10839127749204636,
+    "condition_silhouette_harmony": 0.11105865970199473
+  },
+  "leiden_resolution": 0.8,
+  "n_leiden": 15,
+  "annotation_agreement": [
+    {
+      "comparison": "marker_cell_type vs author_cell_type",
+      "accuracy": 0.9188609162195626,
+      "ari": 0.8859917422342399,
+      "n": 24230
+    },
+    {
+      "comparison": "celltypist_lineage vs author_cell_type",
+      "accuracy": 0.7809327280231119,
+      "ari": 0.7294384695868144,
+      "n": 24230
+    },
+    {
+      "comparison": "cell_type vs author_cell_type",
+      "accuracy": 0.9188609162195626,
+      "ari": 0.8859917422342399,
+      "n": 24230
+    },
+    {
+      "comparison": "marker_cell_type vs celltypist_lineage",
+      "accuracy": 0.7834502682624845,
+      "ari": 0.7693362671179065,
+      "n": 24230
+    }
+  ],
+  "composition": [
+    {
+      "cell_type": "B cells",
+      "n_donors": 8,
+      "mean_control": 0.09941136494991668,
+      "mean_stimulated": 0.10411819824216131,
+      "mean_delta": 0.004706833292244635,
+      "ci95_low": -0.0051873696382518444,
+      "ci95_high": 0.014601036222741115,
+      "t_statistic": 1.124890224026109,
+      "t_pvalue": 0.2977227322879868,
+      "wilcoxon_statistic": 9.0,
+      "wilcoxon_pvalue": 0.25,
+      "t_padj": 0.3969636430506491,
+      "wilcoxon_padj": 0.3333333333333333
+    },
+    {
+      "cell_type": "CD14+ Monocytes",
+      "n_donors": 8,
+      "mean_control": 0.2651116824289022,
+      "mean_stimulated": 0.24903043430117872,
+      "mean_delta": -0.016081248127723484,
+      "ci95_low": -0.0367606604049405,
+      "ci95_high": 0.0045981641494935305,
+      "t_statistic": -1.838838977091735,
+      "t_pvalue": 0.10852961088473184,
+      "wilcoxon_statistic": 6.0,
+      "wilcoxon_pvalue": 0.109375,
+      "t_padj": 0.21705922176946368,
+      "wilcoxon_padj": 0.21875
+    },
+    {
+      "cell_type": "CD4 T cells",
+      "n_donors": 8,
+      "mean_control": 0.4259167642374716,
+      "mean_stimulated": 0.42307682085050324,
+      "mean_delta": -0.0028399433869684063,
+      "ci95_low": -0.018318170933587563,
+      "ci95_high": 0.01263828415965075,
+      "t_statistic": -0.4338609821925547,
+      "t_pvalue": 0.6774469348379192,
+      "wilcoxon_statistic": 17.0,
+      "wilcoxon_pvalue": 0.9453125,
+      "t_padj": 0.6774469348379192,
+      "wilcoxon_padj": 0.9453125
+    },
+    {
+      "cell_type": "CD8 T cells",
+      "n_donors": 8,
+      "mean_control": 0.08333399435726237,
+      "mean_stimulated": 0.07912351859624227,
+      "mean_delta": -0.004210475761020096,
+      "ci95_low": -0.009594157294392568,
+      "ci95_high": 0.0011732057723523774,
+      "t_statistic": -1.849328017182118,
+      "t_pvalue": 0.1068724237758389,
+      "wilcoxon_statistic": 6.0,
+      "wilcoxon_pvalue": 0.109375,
+      "t_padj": 0.21705922176946368,
+      "wilcoxon_padj": 0.21875
+    },
+    {
+      "cell_type": "Dendritic cells",
+      "n_donors": 8,
+      "mean_control": 0.013061122780107601,
+      "mean_stimulated": 0.017146536228015753,
+      "mean_delta": 0.004085413447908149,
+      "ci95_low": 0.001203922601955969,
+      "ci95_high": 0.00696690429386033,
+      "t_statistic": 3.352593581991627,
+      "t_pvalue": 0.012207359501927126,
+      "wilcoxon_statistic": 1.0,
+      "wilcoxon_pvalue": 0.015625,
+      "t_padj": 0.0488294380077085,
+      "wilcoxon_padj": 0.0625
+    },
+    {
+      "cell_type": "FCGR3A+ Monocytes",
+      "n_donors": 8,
+      "mean_control": 0.04303726787341665,
+      "mean_stimulated": 0.04561845231791646,
+      "mean_delta": 0.0025811844444998057,
+      "ci95_low": -0.004076431560397234,
+      "ci95_high": 0.009238800449396846,
+      "t_statistic": 0.9167743124278732,
+      "t_pvalue": 0.3897527908799609,
+      "wilcoxon_statistic": 10.0,
+      "wilcoxon_pvalue": 0.3125,
+      "t_padj": 0.4454317610056696,
+      "wilcoxon_padj": 0.35714285714285715
+    },
+    {
+      "cell_type": "Megakaryocytes",
+      "n_donors": 8,
+      "mean_control": 0.002788139662828341,
+      "mean_stimulated": 0.006084468381624436,
+      "mean_delta": 0.003296328718796095,
+      "ci95_low": 0.0016836214118940527,
+      "ci95_high": 0.0049090360256981375,
+      "t_statistic": 4.833225965014164,
+      "t_pvalue": 0.0018924339549924363,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_pvalue": 0.0078125,
+      "t_padj": 0.01513947163993949,
+      "wilcoxon_padj": 0.0625
+    },
+    {
+      "cell_type": "NK cells",
+      "n_donors": 8,
+      "mean_control": 0.06733966371009455,
+      "mean_stimulated": 0.07580157108235785,
+      "mean_delta": 0.00846190737226331,
+      "ci95_low": -0.0063283483565550035,
+      "ci95_high": 0.02325216310108162,
+      "t_statistic": 1.3528658161196145,
+      "t_pvalue": 0.21816460819915148,
+      "wilcoxon_statistic": 9.0,
+      "wilcoxon_pvalue": 0.25,
+      "t_padj": 0.3490633731186424,
+      "wilcoxon_padj": 0.3333333333333333
+    }
+  ],
+  "composition_author_labels": [
+    {
+      "cell_type": "B cells",
+      "n_donors": 8,
+      "mean_control": 0.09846060290508643,
+      "mean_stimulated": 0.09692959321614843,
+      "mean_delta": -0.001531009688938009,
+      "ci95_low": -0.010350326857132159,
+      "ci95_high": 0.007288307479256141,
+      "t_statistic": -0.41049239650235053,
+      "t_pvalue": 0.69371841830655,
+      "wilcoxon_statistic": 15.0,
+      "wilcoxon_pvalue": 0.7421875,
+      "t_padj": 0.7928210494932,
+      "wilcoxon_padj": 0.84375
+    },
+    {
+      "cell_type": "CD14+ Monocytes",
+      "n_donors": 8,
+      "mean_control": 0.241828908979966,
+      "mean_stimulated": 0.2253145773047988,
+      "mean_delta": -0.016514331675167204,
+      "ci95_low": -0.03932577206963127,
+      "ci95_high": 0.006297108719296861,
+      "t_statistic": -1.7118686283144156,
+      "t_pvalue": 0.1306540822412899,
+      "wilcoxon_statistic": 5.0,
+      "wilcoxon_pvalue": 0.078125,
+      "t_padj": 0.22718695136573194,
+      "wilcoxon_padj": 0.15625
+    },
+    {
+      "cell_type": "CD4 T cells",
+      "n_donors": 8,
+      "mean_control": 0.41450562884085057,
+      "mean_stimulated": 0.4141204896967197,
+      "mean_delta": -0.0003851391441308423,
+      "ci95_low": -0.019963614035818446,
+      "ci95_high": 0.019193335747556762,
+      "t_statistic": -0.04651584791398315,
+      "t_pvalue": 0.964198346908568,
+      "wilcoxon_statistic": 16.0,
+      "wilcoxon_pvalue": 0.84375,
+      "t_padj": 0.964198346908568,
+      "wilcoxon_padj": 0.84375
+    },
+    {
+      "cell_type": "CD8 T cells",
+      "n_donors": 8,
+      "mean_control": 0.08492136730253791,
+      "mean_stimulated": 0.07719693163298963,
+      "mean_delta": -0.007724435669548262,
+      "ci95_low": -0.012884882148007698,
+      "ci95_high": -0.002563989191088826,
+      "t_statistic": -3.5394975977999072,
+      "t_pvalue": 0.009476246163508294,
+      "wilcoxon_statistic": 1.0,
+      "wilcoxon_pvalue": 0.015625,
+      "t_padj": 0.07580996930806636,
+      "wilcoxon_padj": 0.125
+    },
+    {
+      "cell_type": "Dendritic cells",
+      "n_donors": 8,
+      "mean_control": 0.018134873420554816,
+      "mean_stimulated": 0.0208051457461629,
+      "mean_delta": 0.0026702723256080783,
+      "ci95_low": -0.0011459996768841355,
+      "ci95_high": 0.006486544328100292,
+      "t_statistic": 1.6545441979414588,
+      "t_pvalue": 0.14199184460358247,
+      "wilcoxon_statistic": 7.0,
+      "wilcoxon_pvalue": 0.1484375,
+      "t_padj": 0.22718695136573194,
+      "wilcoxon_padj": 0.2375
+    },
+    {
+      "cell_type": "FCGR3A+ Monocytes",
+      "n_donors": 8,
+      "mean_control": 0.06098281690020256,
+      "mean_stimulated": 0.07141041891342564,
+      "mean_delta": 0.010427602013223085,
+      "ci95_low": 0.0008199937442280574,
+      "ci95_high": 0.020035210282218115,
+      "t_statistic": 2.5664410866955807,
+      "t_pvalue": 0.0372004508633551,
+      "wilcoxon_statistic": 3.0,
+      "wilcoxon_pvalue": 0.0390625,
+      "t_padj": 0.1488018034534204,
+      "wilcoxon_padj": 0.15625
+    },
+    {
+      "cell_type": "Megakaryocytes",
+      "n_donors": 8,
+      "mean_control": 0.00843158448493812,
+      "mean_stimulated": 0.009684591378066786,
+      "mean_delta": 0.001253006893128667,
+      "ci95_low": -0.002881719360433245,
+      "ci95_high": 0.0053877331466905785,
+      "t_statistic": 0.7165868561074761,
+      "t_pvalue": 0.4968347397628864,
+      "wilcoxon_statistic": 13.0,
+      "wilcoxon_pvalue": 0.546875,
+      "t_padj": 0.6624463196838485,
+      "wilcoxon_padj": 0.7291666666666666
+    },
+    {
+      "cell_type": "NK cells",
+      "n_donors": 8,
+      "mean_control": 0.0727342171658636,
+      "mean_stimulated": 0.08453825211168808,
+      "mean_delta": 0.011804034945824497,
+      "ci95_low": -0.002212022297214988,
+      "ci95_high": 0.025820092188863983,
+      "t_statistic": 1.991437878395278,
+      "t_pvalue": 0.08670723109928735,
+      "wilcoxon_statistic": 5.0,
+      "wilcoxon_pvalue": 0.078125,
+      "t_padj": 0.22718695136573194,
+      "wilcoxon_padj": 0.15625
+    }
+  ],
+  "de_summary": [
+    {
+      "cell_type": "CD14+ Monocytes",
+      "n_samples": 16,
+      "n_donors": 8.0,
+      "n_genes_tested": 9751,
+      "n_significant": 2231,
+      "n_up": 1258,
+      "n_down": 973,
+      "skipped": false
+    },
+    {
+      "cell_type": "FCGR3A+ Monocytes",
+      "n_samples": 14,
+      "n_donors": 8.0,
+      "n_genes_tested": 4892,
+      "n_significant": 681,
+      "n_up": 463,
+      "n_down": 218,
+      "skipped": false
+    },
+    {
+      "cell_type": "CD4 T cells",
+      "n_samples": 16,
+      "n_donors": 8.0,
+      "n_genes_tested": 9729,
+      "n_significant": 526,
+      "n_up": 400,
+      "n_down": 126,
+      "skipped": false
+    },
+    {
+      "cell_type": "B cells",
+      "n_samples": 16,
+      "n_donors": 8.0,
+      "n_genes_tested": 7556,
+      "n_significant": 521,
+      "n_up": 389,
+      "n_down": 132,
+      "skipped": false
+    },
+    {
+      "cell_type": "NK cells",
+      "n_samples": 16,
+      "n_donors": 8.0,
+      "n_genes_tested": 5587,
+      "n_significant": 281,
+      "n_up": 228,
+      "n_down": 53,
+      "skipped": false
+    },
+    {
+      "cell_type": "Dendritic cells",
+      "n_samples": 9,
+      "n_donors": 5.0,
+      "n_genes_tested": 3248,
+      "n_significant": 253,
+      "n_up": 222,
+      "n_down": 31,
+      "skipped": false
+    },
+    {
+      "cell_type": "CD8 T cells",
+      "n_samples": 14,
+      "n_donors": 7.0,
+      "n_genes_tested": 5174,
+      "n_significant": 200,
+      "n_up": 185,
+      "n_down": 15,
+      "skipped": false
+    },
+    {
+      "cell_type": "Megakaryocytes",
+      "n_samples": 1,
+      "n_donors": NaN,
+      "n_genes_tested": 0,
+      "n_significant": 0,
+      "n_up": 0,
+      "n_down": 0,
+      "skipped": true
+    }
+  ],
+  "top_cell_type": "CD14+ Monocytes",
+  "top_enrichment": [
+    {
+      "name": "prerank",
+      "term": "Interferon Gamma Response",
+      "es": 0.8560563336015425,
+      "nes": 2.7449433596876602,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.0,
+      "fwer_p-val": 0.0,
+      "tag_%": "135/190",
+      "gene_%": "7.13%",
+      "lead_genes": "ISG20;PLSCR1;IFITM2;IRF7;SAMD9L;OASL;NMI;IFIT3;TNFSF10;ISG15;IDO1;PARP14;VAMP5;IRF2;DDX58;IFIT2;EPSTI1;BST2;SOCS1;CXCL10;UBE2L6;MT2A;IFIT1;CXCL11;IFI35;GBP4;SP110;SLAMF7;PARP12;HLA-B;EIF2AK2;IFIH1;MX1;RNF213;CASP4;GCH1;RSAD2;CD38;CCL7;LAP3;PSMB9;CD69;RBCK1;RTP4;ADAR;HLA-A;TAP1;LY6E;OAS2;IFITM3;XAF1;IFI27;DHX58;B2M;CMPK2;CCL2;STAT1;TRAFD1;APOL6;ZNFX1;RIPK2;HERC6;ST3GAL5;CD40;TRIM14;MX2;OAS3;FGL2;TNFAIP6;PML;CASP1;LYSMD2;IFI44;JAK2;TOR1B;ZBP1;STAT2;IL10RA;PSME2;CMKLR1;HELZ2;PSME1;DDX60;SERPING1;TRIM21;IRF8;CASP8;PNPT1;CXCL9;TDRD7;CD74;TXNIP;IFI44L;SAMHD1;IL15RA;IL15;MTHFD2;BATF2;PSMB8;CD274;CD86;SPPL2A;TAPBP;OGFR;MYD88;FAS;TNFAIP2;CASP3;CASP7;SOD2;STAT3;ST8SIA4;MVP;IRF1;LGALS3BP;USP18;SECTM1;SLC25A28;PELI1;CCL5;CFB;TRIM25;ARID5B;NLRC5;IL6;TRIM26;SRI;LCP2;HLA-DRB1;EIF4E3;CMTR1;PSMA3;PDE4B;IRF5;IRF9"
+    },
+    {
+      "name": "prerank",
+      "term": "Interferon Alpha Response",
+      "es": 0.9209032935569635,
+      "nes": 2.7447387663508613,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.0,
+      "fwer_p-val": 0.0,
+      "tag_%": "87/93",
+      "gene_%": "7.13%",
+      "lead_genes": "ISG20;PLSCR1;IFITM2;IRF7;SAMD9L;OASL;NMI;IFIT3;ISG15;PARP14;IRF2;HLA-C;IFIT2;EPSTI1;BST2;CXCL10;UBE2L6;CXCL11;IFI35;GBP4;SP110;GMPR;PARP12;SAMD9;EIF2AK2;IFIH1;IFITM1;OAS1;CCRL2;MX1;PARP9;CD47;RSAD2;LAP3;PSMB9;RTP4;ADAR;TAP1;ELF1;LY6E;IFITM3;IFI27;DHX58;B2M;CMPK2;TRAFD1;NUB1;RIPK2;HERC6;TRIM14;NCOA7;SELL;CASP1;IFI44;MOV10;STAT2;PSME2;TRIM5;HELZ2;CNP;PSME1;DDX60;LPAR6;TMEM140;TRIM21;CASP8;PNPT1;TDRD7;CD74;TXNIP;IFI44L;IL15;BATF2;PSMB8;OGFR;GBP2;LAMP3;IRF1;LGALS3BP;USP18;SLC25A28;UBA7;TRIM25;TRIM26;CMTR1;PSMA3;IRF9"
+    },
+    {
+      "name": "prerank",
+      "term": "Oxidative Phosphorylation",
+      "es": -0.4868380800545337,
+      "nes": -1.971316512011953,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.004293785310734464,
+      "fwer_p-val": 0.002,
+      "tag_%": "84/178",
+      "gene_%": "18.80%",
+      "lead_genes": "ATP6V0B;NDUFAB1;NDUFA4;UQCRC1;ECH1;SLC25A5;TIMM13;COX4I1;UQCRB;CYC1;SLC25A3;UQCRH;SLC25A11;LDHA;NDUFS6;COX7A2L;VDAC2;ACAA1;NDUFA2;POLR2F;NDUFA8;TOMM22;MRPS12;MDH2;SUCLG1;NDUFS3;NDUFS8;POR;COX5A;MRPS15;ATP6AP1;HSD17B10;PDHA1;ETFA;PRDX3;SLC25A6;ACADVL;GRPEL1;ETFB;IDH3B;TIMM17A;TIMM10;COX8A;ACAA2;HTRA2;AIFM1;NDUFA6;VDAC1;PHB2;MDH1;GPX4;MRPL34;ACO2;PDHB;NDUFB6;NDUFB1;MRPL35;UQCRQ;FH;TIMM50;ATP6V1D;MRPS11;PMPCA;MRPL11;SUPV3L1;NDUFS1;HSPA9;MRPL15;PDK4;IDH3G;ISCU;NDUFV1;COX6B1;UQCR10;SDHC;UQCRC2;NDUFS7;NDUFA3;TIMM8B;NDUFB7;TCIRG1;NDUFS2;IDH3A;COX10"
+    },
+    {
+      "name": "prerank",
+      "term": "Myc Targets V1",
+      "es": -0.48063156754642994,
+      "nes": -1.9198790294279835,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.002146892655367232,
+      "fwer_p-val": 0.002,
+      "tag_%": "87/189",
+      "gene_%": "13.16%",
+      "lead_genes": "RPL6;NDUFAB1;RPL14;RPLP0;RPS3;RPS6;HNRNPA1;PABPC1;CYC1;PA2G4;PGK1;TUFM;SLC25A3;EIF3D;XRCC6;CCT5;SNRPD3;EEF1B2;EIF4G2;DDX18;RPS2;SET;SNRPD1;LDHA;LSM7;RANBP1;PABPC4;RPL22;EIF4E;PRPF31;HNRNPA3;HDGF;COX5A;PPIA;RSL1D1;CCT2;PPM1G;ACP1;POLD2;PRDX3;RPL18;RPL34;GLO1;RPS10;SERBP1;PSMD14;TXNL4A;HNRNPC;HDAC2;PSMD8;C1QBP;EIF3B;NPM1;SRSF3;ERH;TFDP1;EXOSC7;MRPL23;VDAC1;PHB2;EIF3J;DDX21;PSMD3;NCBP2;RAD23B;YWHAE;SRSF1;NOP16;RPS5;EIF4A1;NHP2;IMPDH2;CCT3;PSMA7;UBA2;CCT7;PSMD7;SYNCRIP;SNRPD2;CNBP;ETF1;PHB;STARD7;PSMD1;HDDC2;ILF2;SNRPA1"
+    },
+    {
+      "name": "prerank",
+      "term": "Angiogenesis",
+      "es": -0.6964525974437923,
+      "nes": -1.8790824437150044,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.0028625235404896423,
+      "fwer_p-val": 0.004,
+      "tag_%": "11/20",
+      "gene_%": "14.00%",
+      "lead_genes": "VCAN;VEGFA;THBD;OLR1;S100A4;NRP1;TNFRSF21;TIMP1;ITGAV;LRPAP1;CXCL6"
+    },
+    {
+      "name": "prerank",
+      "term": "Allograft Rejection",
+      "es": 0.5726584147984288,
+      "nes": 1.853481720562117,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.0,
+      "fwer_p-val": 0.0,
+      "tag_%": "70/175",
+      "gene_%": "14.70%",
+      "lead_genes": "IRF7;LYN;CCR5;SOCS1;CCR1;CD47;CCL7;HLA-E;HLA-A;IGSF6;TAP1;B2M;CCL2;STAT1;RIPK2;CD40;CTSS;JAK2;UBE2D1;IRF8;CXCL9;CD74;IL15;CD86;CCL4;TAPBP;CD80;GCNT1;FAS;GBP2;PTPRC;ST8SIA4;CCL5;ABI1;CRTAM;CD1D;TGFB1;IL6;PRF1;NCK1;LCP2;ITGB2;CCL13;CD4;CD7;GZMA;KLRD1;IL2RA;C2;TRAT1;GZMB;CD247;LY86;CD2;IRF4;IL2RG;EIF5A;CCND2;TNF;FASLG;CD3G;STAT4;PSMB10;CD3D;PRKCB;CD3E;LCK;ELF4;CSK;CD8A"
+    },
+    {
+      "name": "prerank",
+      "term": "Inflammatory Response",
+      "es": 0.5798260585435882,
+      "nes": 1.850937757243828,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.0,
+      "fwer_p-val": 0.0,
+      "tag_%": "57/169",
+      "gene_%": "8.45%",
+      "lead_genes": "IRF7;NMI;TNFSF10;LYN;BST2;CXCL10;CXCL11;KLF6;EIF2AK2;SLC31A2;IFITM1;CCRL2;GCH1;CCL7;CD69;RTP4;LY6E;C3AR1;CCL2;RIPK2;CD40;TNFAIP6;SELL;IL10RA;CMKLR1;MSR1;CD48;CXCL9;IL15RA;CCR7;IL15;EDN1;TAPBP;EMP3;FFAR2;MXD1;AQP9;P2RX4;LAMP3;IRF1;AXL;CCL5;IL7R;ABI1;PTPRE;GNAI3;PTGER2;MEFV;IL6;SRI;LCP2;P2RX7;PDE4B;KCNJ2;PTGER4;RHOG;NFKBIA"
+    },
+    {
+      "name": "prerank",
+      "term": "Complement",
+      "es": 0.5838074571909283,
+      "nes": 1.8426949397764847,
+      "nom_p-val": 0.0,
+      "fdr_q-val": 0.0,
+      "fwer_p-val": 0.0,
+      "tag_%": "63/162",
+      "gene_%": "12.06%",
+      "lead_genes": "PLSCR1;IRF7;PLEK;HSPA1A;LYN;CTSC;IRF2;CASP4;LAP3;PSMB9;APOBEC3G;FCN1;GNB4;GCA;CTSS;USP15;CASP1;JAK2;SERPING1;CASP10;CTSB;APOBEC3F;FCER1G;CTSL;CALM1;ATOX1;DUSP5;CASP3;CASP7;VCPIP1;IRF1;MSRB1;CCL5;GPD2;ANXA5;CFB;GNAI3;CD59;LAMP2;IL6;PLA2G7;LCP2;KYNU;GMFB;CPM;GNB2;DUSP6;RHOG;CALM3;CTSD;GZMA;C2;GNG2;TNFAIP3;GZMB;LIPA;ERAP2;GRB2;S100A13;C1QC;SERPINA1;PSEN1;CD46"
+    }
+  ],
+  "ifn_genes": [
+    {
+      "gene": "IRF7",
+      "log2FoldChange": 3.4989496180613164,
+      "pvalue": 6.535478117113711e-80,
+      "padj": 3.540413728887544e-77
+    },
+    {
+      "gene": "IFIT3",
+      "log2FoldChange": 7.814186269475668,
+      "pvalue": 2.2876808128047234e-66,
+      "padj": 7.96684843059245e-64
+    },
+    {
+      "gene": "ISG15",
+      "log2FoldChange": 7.650861476003805,
+      "pvalue": 2.1184855518454385e-63,
+      "padj": 5.738153504456908e-61
+    },
+    {
+      "gene": "IFIT1",
+      "log2FoldChange": 8.588197695641796,
+      "pvalue": 1.1350634828753623e-49,
+      "padj": 1.3835005026897073e-47
+    },
+    {
+      "gene": "OAS1",
+      "log2FoldChange": 5.176400690399025,
+      "pvalue": 2.450271348489315e-43,
+      "padj": 2.0247962643321453e-41
+    },
+    {
+      "gene": "MX1",
+      "log2FoldChange": 6.230382099809587,
+      "pvalue": 3.495181941601329e-43,
+      "padj": 2.793567140373325e-41
+    },
+    {
+      "gene": "STAT1",
+      "log2FoldChange": 2.3337796115726688,
+      "pvalue": 1.2522911826164404e-29,
+      "padj": 5.109243230833854e-28
+    },
+    {
+      "gene": "IFI6",
+      "log2FoldChange": 5.009108694908892,
+      "pvalue": 1.2825772175802167e-27,
+      "padj": 4.7552891439637614e-26
+    }
+  ],
+  "pseudoreplication": {
+    "n_genes_compared": 12096,
+    "cell_level_p_lt_0.05": 0.18427579365079366,
+    "pseudobulk_p_lt_0.05": 0.3460648148148148,
+    "n_pseudobulk_not_significant": 8646,
+    "cell_level_p_lt_0.05_among_pseudobulk_ns": 0.04823039555863983,
+    "n_small_effect_genes": 2629,
+    "cell_p_lt_0.05_small_effect": 0.10840623811335108,
+    "pseudobulk_p_lt_0.05_small_effect": 0.015595283377710156,
+    "n_cell_sig_but_pseudobulk_fdr_ns": 417,
+    "n_cell_p_lt_1e-10_but_pseudobulk_fdr_ns": 77,
+    "max_cell_abs_z": 65.74469
+  },
+  "cell_type_counts": {
+    "CD4 T cells": 10514,
+    "CD14+ Monocytes": 5778,
+    "B cells": 2631,
+    "CD8 T cells": 2056,
+    "NK cells": 1781,
+    "FCGR3A+ Monocytes": 1040,
+    "Dendritic cells": 331,
+    "Megakaryocytes": 99
+  },
+  "condition_counts": {
+    "stimulated": 12299,
+    "control": 11931
+  }
+}
